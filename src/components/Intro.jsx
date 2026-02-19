@@ -50,7 +50,7 @@ export default function Intro() {
           transition={{ duration: 1 }}
           className="text-4xl md:text-6xl font-extrabold text-[#E50914] drop-shadow-[0_0_20px_rgba(229,9,20,0.8)]"
         >
-          Bienvenue chez GasCom e-Sport
+          Bienvenue chez GasCom esports
         </motion.h1>
 
         <motion.p
